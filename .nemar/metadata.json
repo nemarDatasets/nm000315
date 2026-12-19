@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shin2022: Closed-loop 1D left/right motor imagery EEG dataset (live recordings)",
-  "description": "A closed-loop EEG dataset of one-dimensional left/right motor imagery cursor control recorded from 10 healthy participants using a 16-channel dry-electrode system. Participants imagined left- or right-hand movement to drive a cursor toward a target under continuous visual feedback, completing 11 runs of 24 trials each while online control parameters were varied. The data support research on sensorimotor rhythm-based brain-computer interfaces and closed-loop decoding.",
-  "methods_description": "EEG was recorded at 250 Hz from 16 dry electrodes (g.tec g.Nautilus RESEARCH with g.SAHARA) using BCI2000. Each subject completed one session of 11 runs with 24 trials per run (12 left, 12 right). Online control used autoregressive spectrum alpha-band power with a Laplacian spatial filter around C3 and C4, with visual cursor feedback.",
+  "description": "This dataset contains closed-loop EEG recordings from 10 healthy participants performing 1D left/right motor imagery cursor control based on sensorimotor rhythms. Data were acquired with a 16-channel dry-electrode g.tec g.Nautilus system under BCI2000, across 11 runs of 24 trials each, while online control parameters were varied. It supports research on brain-computer interfaces and closed-loop motor imagery decoding.",
+  "methods_description": "Participants imagined left- or right-hand movement to move a cursor toward a left or right target under continuous visual feedback. Each subject completed one session of 11 runs with 24 trials per run (12 left, 12 right). EEG was recorded at 250 Hz from 16 dry g.SAHARA electrodes using a g.tec g.Nautilus RESEARCH amplifier and BCI2000 software.",
   "license": "CC BY 4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,20 +15,16 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "EEG"
     },
     {
       "term": "motor imagery"
     },
     {
       "term": "sensorimotor rhythm"
+    },
+    {
+      "term": "brain-computer interface"
     },
     {
       "term": "closed-loop"
@@ -78,16 +74,18 @@
     "eeg"
   ],
   "sizes": [
-    "804 MB (204 files)"
+    "1.15 GB (415 files)"
   ],
   "formats": [
     ".dat",
-    ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "9900a8fe8e722187128ed0a21d857021aeeb38bf38ced94f1315c53dd30d493d"
+  "source_hash": "4421cf350a69f6df65d14615d7da74a643ce7693b1dff4be849d393e04304f10"
 }
