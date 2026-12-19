@@ -157,3 +157,7 @@ Verbatim from the source:
 > The studies involving human participants were reviewed and approved by the Institutional Review Board of Carnegie Mellon University. The patients/participants provided their written informed consent to participate in this study.
 
 Source: cached paper .paper-audit/Shin2022/paper-10_3389_fnhum_2022_951591.txt (Shin, Suma & He 2022, Front. Hum. Neurosci. 16:951591, DOI 10.3389/fnhum.2022.951591).
+
+## Version 1.1.0 (2026-12-19)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`ffc83b78`): Rebuilds all 110 EEG recordings losslessly as IEEE-754 float32 BrainVision without 1-second EDF/BDF record padding using the current MOABB exporter (raw float32 rel_l2=2.88e-8), stored via git-annex on nemar-s3. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.0.0 `*_scans.tsv` tables are archived under `sourcedata/scans-1.0.0/`.
