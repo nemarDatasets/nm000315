@@ -22,4 +22,4 @@ onset	duration	trial_type	value	sample
 216.576	3.0	left_hand	1	54144
 228.352	3.0	right_hand	2	57088
 239.872	3.0	right_hand	2	59968
-249.344	1.656	left_hand	1	62336
+249.344	2.048	left_hand	1	62336
