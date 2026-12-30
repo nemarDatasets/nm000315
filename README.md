@@ -22,6 +22,10 @@ Acquisition
   Sampling rate: 250.0 Hz
   Number of channels: 16
   Channel types: eeg=16
+  Channel names: nine of 16 identified. The source headers carry no labels, but they
+    store the Laplacian filter: channel 7 minus 3, 6, 8, 11 and channel 9 minus
+    5, 8, 10, 13. The article gives it as C3 (F3, T7, Cz, P3) and C4 (F4, T8, Cz,
+    P4). EEG1, EEG2, EEG4, EEG12, EEG14, EEG15 and EEG16 remain unidentified.
   Montage: standard_1005
   Hardware: g.tec g.Nautilus RESEARCH (16 channel)
   Software: BCI2000
