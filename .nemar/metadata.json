@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shin2022: Closed-loop 1D left/right motor imagery EEG dataset (live recordings)",
-  "description": "This dataset contains closed-loop EEG recordings from 10 healthy participants performing 1D left/right motor imagery cursor control based on sensorimotor rhythms. Data were acquired with a 16-channel dry-electrode g.tec g.Nautilus system under BCI2000, across 11 runs of 24 trials each, while online control parameters were varied. It supports research on brain-computer interfaces and closed-loop motor imagery decoding.",
-  "methods_description": "Participants imagined left- or right-hand movement to move a cursor toward a left or right target under continuous visual feedback. Each subject completed one session of 11 runs with 24 trials per run (12 left, 12 right). EEG was recorded at 250 Hz from 16 dry g.SAHARA electrodes using a g.tec g.Nautilus RESEARCH amplifier and BCI2000 software.",
+  "description": "This dataset contains closed-loop one-dimensional left/right motor imagery EEG recordings from 10 healthy participants performing sensorimotor rhythm-based cursor control. Participants imagined left- or right-hand movement to drive a cursor toward a target under continuous visual feedback. Data were recorded with a 16-channel dry-electrode g.Nautilus system across 11 runs per subject while online control parameters were varied.",
+  "methods_description": "EEG was recorded at 250 Hz from 16 dry electrodes (g.tec g.Nautilus RESEARCH, g.SAHARA) using BCI2000. Each subject completed one session of 11 runs with 24 trials per run (12 left, 12 right). Online control used a Laplacian-filtered autoregressive alpha-band spectrum around C3 and C4, with visual cursor feedback.",
   "license": "CC BY 4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,10 +21,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "sensorimotor rhythm"
+      "term": "brain-computer interface"
     },
     {
-      "term": "brain-computer interface"
+      "term": "sensorimotor rhythm"
     },
     {
       "term": "closed-loop"
@@ -84,8 +84,7 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".yaml",
-    ".yml"
+    ".yaml"
   ],
-  "source_hash": "4421cf350a69f6df65d14615d7da74a643ce7693b1dff4be849d393e04304f10"
+  "source_hash": "f19b96d34f367ae56dae7060382374f999f400ae8af0cbedd9a9c1592193132e"
 }
